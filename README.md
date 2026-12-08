@@ -78,8 +78,8 @@ Setting up a clean terminal usually takes an hour of installing fonts, editing J
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/jakkasarvanikuladeepadhitya-ui/Windows-Terminal-Customization.git
+cd Windows-Terminal-Customization
 
 # 2. Run the interactive setup
 python setup_terminal_theme.py
