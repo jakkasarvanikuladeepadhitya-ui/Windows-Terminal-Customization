@@ -71,6 +71,9 @@ Setting up a clean terminal usually takes an hour of installing fonts, editing J
 
 ---
 
+<img width="1413" height="876" alt="Mustang" src="https://github.com/user-attachments/assets/f8daa71c-355c-45c0-b7e6-cf0b0eeb7247" />
+
+
 ## 🚀 Quick Start
 
 ```bash
@@ -81,4 +84,3 @@ cd <your-repo-name>
 # 2. Run the interactive setup
 python setup_terminal_theme.py
 
-<img width="1413" height="876" alt="Mustang" src="https://github.com/user-attachments/assets/e122f8ca-5752-4a58-8a53-8ee92c2d2f6b" />
