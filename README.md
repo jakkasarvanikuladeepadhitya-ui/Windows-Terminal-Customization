@@ -1,8 +1,7 @@
-# Windows-Terminal-Customization
 
 <div align="center">
 
-# ⚡ Terminal Hacker Theme Setup
+# ⚡ Terminal Hacker Theme Setup (or) # Windows-Terminal-Customization
 
 **Transform any boring terminal into a sleek, neon, Kali-inspired command center in one command.**
 
